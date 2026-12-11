@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "MVJT live version"
+git branch -M main
+git remote add origin https://github.com/MVJT TRAVEL AND TOUR/MVJT WEBSITE FINAL
+git push -u origin main
